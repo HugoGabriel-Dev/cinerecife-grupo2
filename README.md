@@ -80,14 +80,6 @@ Tipo: meia
 Valor: R$ 12.00
 -------------------------
 ```
-
------- COMPROVANTE ------
-Venda nº 1
-Filme: Maré Alta no Capibaribe (código 101)
-Sessão: 14:00
-Assento: 10
-Tipo: meia
-Valor: R$ 12.00
 -------------------------
 ## Maior dificuldade e como resolvi
 Nossa maior dificuldade foi as organização de ideias em geral, pois apesar de sabermos como usar diversas ferramentas, quebramos muito a cabeça na parte de organizar e assimilar como colocaríamos todos em prática juntos no mesmo código e solução.
