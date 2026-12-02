@@ -56,6 +56,6 @@ Marque UMA opção:
 
 | Integrante | Ferramenta | Data | Pergunta feita (copie exatamente) | O que fez com a resposta |
 |---|---|---|---|---|
-|  |  |  |  |  |
+|Hugo Gabriel|Claude|02/12/2026|Colei o enunciado e os códigos feitos pelo grupo e pedi para organizar e testar todos|Usou o arquivo feito pelo grupo e organizou-o emcinerecife.py final, revisado pelo grupo e aprovado|
 
 Declaramos que todo o código deste repositório foi escrito pelos integrantes do grupo.
