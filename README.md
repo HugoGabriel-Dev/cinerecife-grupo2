@@ -59,6 +59,7 @@ Fiz as funções básicas que as outras usam. `ler_inteiro` repete a pergunta at
 Juntei as partes de todos em um só arquivo. `exibir_cabecalho` mostra o grupo e a variante, `perguntar_dia_promocional` define se vale o desconto do dia, e `iniciar` é o menu principal, que chama as funções dos colegas em um `while`.
 
 ## Exemplo de uso
+```
 Opção: 5
 Código do filme: 101
 Sessões de Maré Alta no Capibaribe:
@@ -69,6 +70,16 @@ Idade do cliente: 20
 Cliente preferencial (idoso, gestante ou PcD)? (S/N): n
 Número do assento: 10
 Tipo do ingresso - (I)nteira ou (M)eia: m
+
+------ COMPROVANTE ------
+Venda nº 1
+Filme: Maré Alta no Capibaribe (código 101)
+Sessão: 14:00
+Assento: 10
+Tipo: meia
+Valor: R$ 12.00
+-------------------------
+```
 
 ------ COMPROVANTE ------
 Venda nº 1
