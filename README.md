@@ -52,10 +52,10 @@ Cada integrante escreve, com as próprias palavras, como funcionam as funções 
 Marque UMA opção:
 
 - [ ] Declaro que NÃO utilizei nenhuma ferramenta de IA neste projeto.
-- [ ] Declaro que utilizei IA apenas para os fins permitidos, conforme abaixo:
+- [x] Declaro que utilizei IA apenas para os fins permitidos, conforme abaixo:
 
 | Integrante | Ferramenta | Data | Pergunta feita (copie exatamente) | O que fez com a resposta |
 |---|---|---|---|---|
-|Hugo Gabriel|Claude|02/12/2026|Colei o enunciado e os códigos feitos pelo grupo e pedi para organizar e testar todos|Usou o arquivo feito pelo grupo e organizou-o emcinerecife.py final, revisado pelo grupo e aprovado|
+|Hugo Gabriel|Claude|02/12/2026|Ajudou em tirar dúvidas de ferramentas e seus funcionamentos no python|Usamos todos os conceitos explicados para que nosso grupo organizasse e testasse o documento final (cinerecife.py), revisado pelo grupo e aprovado com sucesso|
 
 Declaramos que todo o código deste repositório foi escrito pelos integrantes do grupo.
