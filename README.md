@@ -9,8 +9,8 @@ Projeto final da disciplina Laboratório de Programação — Profª Rafaella Ma
 |Pedro Henrique|12627840428|  |Criar Sair, Listar filmes, Cadastrar filme, e Limpar terminal|
 |Hugo Gabriel|15411410401|HugoGabriel-Dev|Juntar as funções no código e enviar no github|
 |Diego Simon|13760202462|  |Criar Remover filme e Buscar filmes por gênero|
-|Gustavo Soares||  |Criar Relatório de bilheteria e Bomboniere|
-|Nícolas Gomes||  |Criar Vender ingresso e Cancelar venda|
+|Gustavo Soares|127.437.724-25|  |Criar Relatório de bilheteria e Bomboniere|
+|Nícolas Gomes|153.358.904-60|  |Criar Vender ingresso e Cancelar venda|
 
 - Líder: Hugo Gabriel Pereira Paes
 - Variante ( 0-1 — R$ 30,00, segunda-feira, 20%, 40 assentos, Animação)
